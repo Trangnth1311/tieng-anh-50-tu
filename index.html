@@ -1,0 +1,2596 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>50 Từ Vựng Tiếng Anh Cơ Bản - Lộ Trình 10 Ngày</title>
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Học Tiếng Anh">
+  <meta name="theme-color" content="#2563EB">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📖</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-page: #F8FAFC;
+      --bg-card: #FFFFFF;
+      --primary: #2563EB;
+      --primary-hover: #1D4ED8;
+      --primary-light: #EFF6FF;
+      --success: #0D9488;
+      --success-light: #CCFBF1;
+      --warning: #EA580C;
+      --warning-light: #FFF7ED;
+      --story-bg: #FFFBEB;
+      --story-border: #FDE68A;
+      --story-hl: #FEF08A;
+      --text-main: #0F172A;
+      --text-sub: #475569;
+      --border-line: #E2E8F0;
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+      --shadow-md: 0 4px 16px -2px rgba(0,0,0,0.07), 0 2px 6px -1px rgba(0,0,0,0.04);
+      --shadow-lg: 0 10px 25px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 16px 12px 60px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    /* HEADER */
+    header {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-line);
+      text-align: center;
+    }
+
+    .badge-top {
+      display: inline-block;
+      padding: 4px 12px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 700;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: var(--text-sub);
+      max-width: 680px;
+      margin: 0 auto 18px;
+    }
+
+    /* VOICE ENGINE SELECTOR (US FEMALE NATURAL) */
+    .voice-box {
+      background: #EFF6FF;
+      border: 1.5px solid #BFDBFE;
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      text-align: left;
+    }
+
+    .voice-box-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .voice-title-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      color: #1E3A8A;
+      font-weight: 600;
+    }
+
+    .voice-dot {
+      width: 10px;
+      height: 10px;
+      background: #0D9488;
+      border-radius: 50%;
+      display: inline-block;
+      box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.2);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.2); opacity: 0.8; }
+    }
+
+    .voice-badge {
+      background: #DBEAFE;
+      color: #1E40AF;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .btn-test-voice {
+      background: var(--primary);
+      border: none;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+    }
+
+    .btn-test-voice:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .voice-select-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .voice-dropdown {
+      flex: 1;
+      min-width: 260px;
+      background: #FFFFFF;
+      border: 1.5px solid #93C5FD;
+      color: #0F172A;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      outline: none;
+      font-family: inherit;
+    }
+
+    .voice-dropdown:focus {
+      border-color: #2563EB;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    }
+
+    .voice-hint-text {
+      font-size: 12px;
+      color: #2563EB;
+      font-weight: 500;
+      display: block;
+      width: 100%;
+    }
+
+    /* OVERALL PROGRESS */
+    .progress-box {
+      background: #F1F5F9;
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      margin-top: 14px;
+    }
+
+    .progress-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .progress-label {
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .progress-percent {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .progress-bar-bg {
+      width: 100%;
+      height: 12px;
+      background: #CBD5E1;
+      border-radius: 999px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #2563EB, #0D9488);
+      border-radius: 999px;
+      transition: width 0.4s ease;
+      width: 0%;
+    }
+
+    .progress-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 10px;
+    }
+
+    .btn-reset {
+      background: none;
+      border: 1px solid #CBD5E1;
+      color: var(--text-sub);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: all 0.2s;
+    }
+
+    .btn-reset:hover {
+      background: #FEE2E2;
+      border-color: #FCA5A5;
+      color: #DC2626;
+    }
+
+    /* DAY SELECTOR NAV */
+    .day-selector-wrap {
+      margin-bottom: 20px;
+    }
+
+    .section-title-sm {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-sub);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .days-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+    }
+
+    @media (max-width: 640px) {
+      .days-grid {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 6px;
+      }
+    }
+
+    .day-btn {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-line);
+      border-radius: var(--radius-md);
+      padding: 10px 4px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      transition: all 0.2s ease;
+      position: relative;
+      min-height: 58px;
+    }
+
+    .day-btn:hover {
+      border-color: var(--primary);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .day-btn.active {
+      background: var(--primary-light);
+      border-color: var(--primary);
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+    }
+
+    .day-num {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .day-btn.active .day-num {
+      color: var(--primary);
+    }
+
+    .day-status {
+      font-size: 11px;
+      color: var(--text-sub);
+      display: flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .day-check {
+      color: var(--success);
+      font-weight: bold;
+      display: none;
+    }
+
+    .day-btn.completed .day-check {
+      display: inline-block;
+    }
+
+    .day-btn.completed {
+      border-color: var(--success);
+    }
+
+    /* CURRENT DAY HERO INFO */
+    .day-hero {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      border: 1px solid var(--border-line);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .day-hero-info h2 {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .day-topic-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #F1F5F9;
+      color: var(--text-sub);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-top: 4px;
+    }
+
+    .speed-control {
+      display: inline-flex;
+      align-items: center;
+      background: #F1F5F9;
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+
+    .speed-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-sub);
+      padding: 0 6px 0 8px;
+    }
+
+    .speed-btn {
+      background: none;
+      border: none;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-sub);
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s;
+      min-height: 32px;
+    }
+
+    .speed-btn.active {
+      background: var(--primary);
+      color: #FFFFFF;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* 4 TABS NAVIGATION */
+    .tabs-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .tabs-bar {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .tab-btn {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-line);
+      border-radius: var(--radius-md);
+      padding: 12px 6px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-sub);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.2s;
+      min-height: 48px;
+      text-align: center;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    }
+
+    /* TAB CONTENT PANELS */
+    .tab-pane {
+      display: none;
+      animation: fadeIn 0.25s ease-in-out;
+    }
+
+    .tab-pane.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* TAB 1: 5 WORDS LIST */
+    .words-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .word-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-line);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .word-card:hover {
+      border-color: #CBD5E1;
+      box-shadow: var(--shadow-md);
+    }
+
+    .word-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .word-title-group {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .word-main {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .pos-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      background: #F1F5F9;
+      color: var(--text-sub);
+      padding: 2px 8px;
+      border-radius: var(--radius-sm);
+    }
+
+    .word-ipa {
+      font-size: 16px;
+      color: var(--primary);
+      font-weight: 600;
+      font-family: inherit;
+    }
+
+    .word-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-audio {
+      background: var(--primary-light);
+      border: 1px solid #BFDBFE;
+      color: var(--primary);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      transition: all 0.2s;
+    }
+
+    .btn-audio:hover {
+      background: var(--primary);
+      color: #FFFFFF;
+      transform: scale(1.05);
+    }
+
+    .btn-mic-quick {
+      background: #FEF3C7;
+      border: 1px solid #FCD34D;
+      color: #92400E;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: all 0.2s;
+      min-height: 40px;
+    }
+
+    .btn-mic-quick:hover {
+      background: #FDE68A;
+      transform: translateY(-1px);
+    }
+
+    .btn-check-master {
+      background: #F8FAFC;
+      border: 1px solid var(--border-line);
+      color: var(--text-sub);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+      min-height: 40px;
+    }
+
+    .btn-check-master:hover {
+      border-color: var(--success);
+      color: var(--success);
+    }
+
+    .btn-check-master.mastered {
+      background: var(--success-light);
+      border-color: var(--success);
+      color: var(--success);
+    }
+
+    .word-meaning {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .word-example-box {
+      background: #F8FAFC;
+      border-left: 3px solid var(--primary);
+      padding: 10px 14px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-size: 15px;
+    }
+
+    .example-en {
+      color: var(--text-main);
+      font-weight: 500;
+      margin-bottom: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .example-vi {
+      color: var(--text-sub);
+      font-size: 14px;
+    }
+
+    /* TAB 2: CONTEXT STORY */
+    .story-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-line);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .story-intro {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-line);
+    }
+
+    .story-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .story-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-secondary {
+      background: #F1F5F9;
+      border: 1px solid var(--border-line);
+      color: var(--text-main);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+      min-height: 44px;
+    }
+
+    .btn-secondary:hover {
+      background: #E2E8F0;
+    }
+
+    .story-box-en {
+      background: var(--story-bg);
+      border: 1.5px solid var(--story-border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      font-size: 17px;
+      line-height: 1.8;
+      color: var(--text-main);
+      margin-bottom: 16px;
+      position: relative;
+    }
+
+    .hl {
+      background-color: var(--story-hl);
+      color: #854D0E;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+      cursor: pointer;
+      text-decoration: underline dotted #B45309;
+      transition: all 0.15s;
+    }
+
+    .hl:hover {
+      background-color: #FDE047;
+      color: #713F12;
+      box-shadow: 0 2px 6px rgba(180, 83, 9, 0.2);
+    }
+
+    .story-box-vi {
+      background: #F8FAFC;
+      border: 1px solid var(--border-line);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--text-sub);
+      display: block;
+      transition: all 0.2s;
+    }
+
+    .story-box-vi.hidden {
+      display: none;
+    }
+
+    .story-hint {
+      margin-top: 14px;
+      font-size: 13px;
+      color: #94A3B8;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* MODAL POPUP FOR HIGHLIGHTED WORD */
+    .word-modal-backdrop {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(15, 23, 42, 0.5);
+      backdrop-filter: blur(2px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 999;
+    }
+
+    .word-modal-backdrop.open {
+      display: flex;
+    }
+
+    .word-modal-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      max-width: 440px;
+      width: 100%;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border-line);
+      position: relative;
+      animation: popIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes popIn {
+      from { transform: scale(0.9); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .modal-close-btn {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: #F1F5F9;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 16px;
+      color: var(--text-sub);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* TAB 3: 3D FLASHCARD */
+    .flashcard-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .flashcard-meta {
+      width: 100%;
+      max-width: 580px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      color: var(--text-sub);
+      font-weight: 600;
+    }
+
+    .flashcard-counter {
+      background: #F1F5F9;
+      padding: 4px 12px;
+      border-radius: 999px;
+      color: var(--text-main);
+    }
+
+    .flashcard-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .flashcard-status-pill.mastered {
+      background: var(--success-light);
+      color: var(--success);
+    }
+
+    .flashcard-status-pill.review {
+      background: var(--warning-light);
+      color: var(--warning);
+    }
+
+    /* 3D SCENE & CARD */
+    .card-scene {
+      width: 100%;
+      max-width: 580px;
+      height: 340px;
+      perspective: 1200px;
+      cursor: pointer;
+    }
+
+    .card-3d {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-3d.flipped {
+      transform: rotateY(180deg);
+    }
+
+    .card-face {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: var(--radius-lg);
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px 24px;
+      border: 2px solid var(--border-line);
+      background: var(--bg-card);
+      box-sizing: border-box;
+    }
+
+    .card-face-front {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+    }
+
+    .card-face-back {
+      transform: rotateY(180deg);
+      background: linear-gradient(180deg, #FFFFFF 0%, #F0FDF4 100%);
+      border-color: #BBF7D0;
+    }
+
+    .fc-word {
+      font-size: 36px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 6px;
+      line-height: 1.2;
+    }
+
+    @media (max-width: 640px) {
+      .fc-word {
+        font-size: 30px;
+      }
+      .card-scene {
+        height: 310px;
+      }
+    }
+
+    .fc-ipa {
+      font-size: 16px;
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .fc-meaning {
+      font-size: 24px;
+      font-weight: 700;
+      color: #065F46;
+      margin-bottom: 12px;
+    }
+
+    .fc-example-box {
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      border: 1px solid #E2E8F0;
+      max-width: 480px;
+      margin-bottom: 10px;
+    }
+
+    .fc-ex-en {
+      font-size: 15px;
+      color: var(--text-main);
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .fc-ex-vi {
+      font-size: 14px;
+      color: var(--text-sub);
+    }
+
+    .fc-hint-tap {
+      font-size: 13px;
+      color: #94A3B8;
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* FLASHCARD CONTROLS */
+    .flashcard-nav {
+      display: flex;
+      gap: 12px;
+      width: 100%;
+      max-width: 580px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .btn-nav {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-line);
+      color: var(--text-main);
+      padding: 10px 18px;
+      border-radius: var(--radius-md);
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 44px;
+      transition: all 0.2s;
+    }
+
+    .btn-nav:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-flip {
+      background: var(--primary-light);
+      border: 1.5px solid #BFDBFE;
+      color: var(--primary);
+      font-weight: 700;
+      flex: 1;
+      justify-content: center;
+    }
+
+    .btn-flip:hover {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .flashcard-rating {
+      display: flex;
+      gap: 12px;
+      width: 100%;
+      max-width: 580px;
+    }
+
+    .btn-review {
+      flex: 1;
+      background: var(--warning-light);
+      border: 1.5px solid #FED7AA;
+      color: var(--warning);
+      font-size: 15px;
+      font-weight: 700;
+      padding: 12px;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 48px;
+      transition: all 0.2s;
+    }
+
+    .btn-review:hover {
+      background: #FFEDD5;
+      transform: translateY(-1px);
+    }
+
+    .btn-master {
+      flex: 1;
+      background: var(--success-light);
+      border: 1.5px solid #99F6E4;
+      color: var(--success);
+      font-size: 15px;
+      font-weight: 700;
+      padding: 12px;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 48px;
+      transition: all 0.2s;
+    }
+
+    .btn-master:hover {
+      background: #A7F3D0;
+      transform: translateY(-1px);
+    }
+
+    .btn-shuffle {
+      background: none;
+      border: 1px dashed #CBD5E1;
+      color: var(--text-sub);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+    }
+
+    .btn-shuffle:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* TAB 4: AI PRONUNCIATION PRACTICE (LUYỆN ĐỌC & CHẤM ĐIỂM) */
+    .practice-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .practice-selector {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      max-width: 680px;
+    }
+
+    .practice-tab-pill {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-line);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-sub);
+      cursor: pointer;
+      transition: all 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .practice-tab-pill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .practice-tab-pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.25);
+    }
+
+    .practice-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-line);
+      border-radius: var(--radius-lg);
+      padding: 30px 24px;
+      width: 100%;
+      max-width: 680px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .practice-target-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-sub);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .practice-target-word {
+      font-size: 38px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 4px;
+      line-height: 1.2;
+    }
+
+    .practice-target-ipa {
+      font-size: 18px;
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .practice-target-mean {
+      font-size: 20px;
+      font-weight: 600;
+      color: #065F46;
+      margin-bottom: 18px;
+    }
+
+    .practice-listen-btn {
+      background: var(--primary-light);
+      border: 1px solid #BFDBFE;
+      color: var(--primary);
+      font-size: 14px;
+      font-weight: 700;
+      padding: 8px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 24px;
+      transition: all 0.2s;
+    }
+
+    .practice-listen-btn:hover {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    /* BIG MIC RECORDING BUTTON */
+    .record-btn-wrap {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .btn-record-main {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #2563EB, #1D4ED8);
+      border: none;
+      color: #FFFFFF;
+      font-size: 36px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.35);
+      transition: all 0.2s ease;
+      position: relative;
+      z-index: 2;
+    }
+
+    .btn-record-main:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 28px rgba(37, 99, 235, 0.45);
+    }
+
+    .btn-record-main.recording {
+      background: linear-gradient(135deg, #EF4444, #DC2626);
+      box-shadow: 0 8px 24px rgba(239, 68, 68, 0.45);
+      animation: recordPulse 1.5s infinite;
+    }
+
+    @keyframes recordPulse {
+      0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.6); }
+      70% { box-shadow: 0 0 0 20px rgba(239, 68, 68, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+    }
+
+    .record-status-text {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-sub);
+      margin-bottom: 10px;
+    }
+
+    .record-status-text.listening {
+      color: #DC2626;
+      animation: blink 1s infinite;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0.5; }
+    }
+
+    /* AI SCORE RESULT CARD */
+    .ai-result-box {
+      width: 100%;
+      background: #F8FAFC;
+      border: 1.5px solid var(--border-line);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      margin-top: 10px;
+      display: none;
+      animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .ai-result-box.show {
+      display: block;
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .score-dial-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .score-circle {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      border: 4px solid #0D9488;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .score-circle.excellent { border-color: #0D9488; color: #0D9488; }
+    .score-circle.good { border-color: #2563EB; color: #2563EB; }
+    .score-circle.fair { border-color: #EA580C; color: #EA580C; }
+    .score-circle.poor { border-color: #DC2626; color: #DC2626; }
+
+    .score-number {
+      font-size: 26px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .score-unit {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-sub);
+    }
+
+    .score-rating-meta {
+      text-align: left;
+    }
+
+    .score-badge {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .score-tip {
+      font-size: 13px;
+      color: var(--text-sub);
+    }
+
+    .spoken-transcription {
+      background: #FFFFFF;
+      border: 1px solid var(--border-line);
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      margin-bottom: 12px;
+      text-align: left;
+      font-size: 15px;
+    }
+
+    .spoken-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-sub);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .spoken-text {
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .word-feedback-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .wf-word {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .wf-word.correct {
+      background: var(--success-light);
+      color: var(--success);
+      border: 1px solid #99F6E4;
+    }
+
+    .wf-word.missed {
+      background: #FEE2E2;
+      color: #DC2626;
+      border: 1px solid #FCA5A5;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      margin-top: 36px;
+      font-size: 13px;
+      color: #94A3B8;
+      line-height: 1.6;
+    }
+
+    /* TOAST NOTIFICATION */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: #0F172A;
+      color: #FFFFFF;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- HEADER & OVERALL PROGRESS -->
+    <header>
+      <div class="badge-top">Lộ trình tự học 10 ngày • A1 Foundation</div>
+      <h1>50 Từ Vựng Tiếng Anh Cơ Bản</h1>
+      <p class="subtitle">Mỗi ngày 5 từ mới kết hợp câu tình huống, Flashcard 3D & AI chấm điểm phát âm tương tác.</p>
+
+      <!-- VOICE ENGINE SELECTOR (US FEMALE NATURAL) -->
+      <div class="voice-box">
+        <div class="voice-box-top">
+          <div class="voice-title-tag">
+            <span class="voice-dot"></span>
+            <strong>Giọng đọc bản xứ (Anh - Mỹ):</strong>
+            <span id="voice-badge" class="voice-badge">Đang tải giọng Nữ Mỹ...</span>
+          </div>
+          <button class="btn-test-voice" onclick="testCurrentVoice()">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Nghe thử giọng
+          </button>
+        </div>
+        <div class="voice-select-row">
+          <select id="voice-select" class="voice-dropdown" onchange="changeVoice(this.value)">
+            <option value="">Đang tìm kiếm giọng đọc Nữ Anh-Mỹ chất lượng cao...</option>
+          </select>
+          <span class="voice-hint-text">💡 Hệ thống tự động ưu tiên giọng Nữ Mỹ tự nhiên hàng đầu (Microsoft Jenny Natural / Aria Natural trên Edge hoặc Google US English trên Chrome).</span>
+        </div>
+      </div>
+
+      <div class="progress-box">
+        <div class="progress-header">
+          <span class="progress-label">
+            <span>🎯 Tiến độ học tập:</span>
+            <strong id="progress-summary">Đã thuộc 0/50 từ</strong>
+          </span>
+          <span class="progress-percent" id="progress-percent">0%</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="progress-bar-fill"></div>
+        </div>
+        <div class="progress-actions">
+          <button class="btn-reset" onclick="resetProgress()">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+            Đặt lại tiến độ
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- DAY SELECTOR (10 DAYS) -->
+    <div class="day-selector-wrap">
+      <div class="section-title-sm">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="18" y2="10"/></svg>
+        Chọn ngày học (Ngày 1 → Ngày 10)
+      </div>
+      <div class="days-grid" id="days-grid">
+        <!-- Rendered by JavaScript -->
+      </div>
+    </div>
+
+    <!-- CURRENT DAY HERO & SPEED SELECTOR -->
+    <div class="day-hero">
+      <div class="day-hero-info">
+        <h2 id="current-day-heading">Ngày 1: 5 Từ Mới</h2>
+        <div class="day-topic-tag" id="current-topic-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+          <span id="topic-name">Chủ đề: Cảm xúc</span>
+        </div>
+      </div>
+
+      <div class="speed-control">
+        <span class="speed-title">Tốc độ phát âm:</span>
+        <button class="speed-btn active" id="speed-normal" onclick="setSpeed(1.0)">1.0x Chuẩn</button>
+        <button class="speed-btn" id="speed-slow" onclick="setSpeed(0.8)">0.8x Chậm</button>
+      </div>
+    </div>
+
+    <!-- 4 TABS -->
+    <div class="tabs-bar">
+      <button class="tab-btn active" id="tab-btn-1" onclick="switchTab(1)">
+        <span>📖</span>
+        <span>Tab 1: 5 Từ Mới</span>
+      </button>
+      <button class="tab-btn" id="tab-btn-2" onclick="switchTab(2)">
+        <span>💬</span>
+        <span>Tab 2: Tình Huống</span>
+      </button>
+      <button class="tab-btn" id="tab-btn-3" onclick="switchTab(3)">
+        <span>🃏</span>
+        <span>Tab 3: Flashcard 3D</span>
+      </button>
+      <button class="tab-btn" id="tab-btn-4" onclick="switchTab(4)">
+        <span>🎙️</span>
+        <span>Tab 4: AI Chấm Điểm</span>
+      </button>
+    </div>
+
+    <!-- TAB 1: 5 WORDS LIST -->
+    <div class="tab-pane active" id="tab-pane-1">
+      <div class="words-list" id="words-list">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+
+    <!-- TAB 2: CONTEXT STORY -->
+    <div class="tab-pane" id="tab-pane-2">
+      <div class="story-card">
+        <div class="story-intro">
+          <div class="story-title">✨ Đoạn Tình Huống Ghép 5 Từ Mới Hôm Nay</div>
+          <div class="story-controls">
+            <button class="btn-secondary" onclick="speakStory()">
+              <span>🔊</span>
+              <span>Nghe cả đoạn</span>
+            </button>
+            <button class="btn-secondary" onclick="toggleTranslation()">
+              <span id="trans-btn-icon">👁️</span>
+              <span id="trans-btn-text">Ẩn dịch nghĩa</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="story-box-en" id="story-en-box">
+          <!-- Story with highlight words -->
+        </div>
+
+        <div class="story-box-vi" id="story-vi-box">
+          <!-- Vietnamese translation -->
+        </div>
+
+        <div class="story-hint">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          Mẹo: Nhấp chuột hoặc chạm vào các từ được highlight màu vàng để nghe phát âm và xem nghĩa chi tiết.
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: 3D FLASHCARD -->
+    <div class="tab-pane" id="tab-pane-3">
+      <div class="flashcard-section">
+        <div class="flashcard-meta">
+          <span class="flashcard-counter" id="fc-counter">Thẻ 1 / 5</span>
+          <span class="flashcard-status-pill review" id="fc-status-pill">↻ Cần ôn lại</span>
+          <button class="btn-shuffle" onclick="shuffleCards()">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+            Xáo trộn thẻ
+          </button>
+        </div>
+
+        <!-- 3D Card Scene -->
+        <div class="card-scene" onclick="flipCard()">
+          <div class="card-3d" id="flashcard-3d">
+            <!-- Front Face -->
+            <div class="card-face card-face-front">
+              <span class="pos-badge" id="fc-front-pos">adj</span>
+              <div class="fc-word" id="fc-front-word">Happy</div>
+              <div class="fc-ipa" id="fc-front-ipa">/ˈhæp.i/</div>
+              <button class="btn-audio" onclick="event.stopPropagation(); speakCurrentWord();" title="Nghe phát âm">🔊</button>
+              <div class="fc-hint-tap">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 16l-4-4 4-4"/><path d="M17 8l4 4-4 4"/></svg>
+                Chạm vào thẻ hoặc bấm phím Space để lật mặt sau
+              </div>
+            </div>
+
+            <!-- Back Face -->
+            <div class="card-face card-face-back">
+              <span class="pos-badge" id="fc-back-pos">Nghĩa tiếng Việt</span>
+              <div class="fc-meaning" id="fc-back-mean">Vui vẻ, hạnh phúc</div>
+              <div class="fc-example-box">
+                <div class="fc-ex-en" id="fc-back-ex">I am very happy today.</div>
+                <div class="fc-ex-vi" id="fc-back-ex-vi">→ Hôm nay tôi rất vui.</div>
+              </div>
+              <button class="btn-audio" onclick="event.stopPropagation(); speakCurrentWordExample();" title="Nghe câu ví dụ">🔊</button>
+              <div class="fc-hint-tap">
+                Chạm vào thẻ để lật lại mặt trước
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="flashcard-nav">
+          <button class="btn-nav" onclick="prevCard()" title="Thẻ trước">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            Trước
+          </button>
+          <button class="btn-nav btn-flip" onclick="flipCard()">
+            🔄 Lật thẻ (Space)
+          </button>
+          <button class="btn-nav" onclick="nextCard()" title="Thẻ sau">
+            Sau
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+
+        <!-- Rating Buttons (Master / Review) -->
+        <div class="flashcard-rating">
+          <button class="btn-review" onclick="markCurrentCard(false)">
+            ↻ Cần ôn lại
+          </button>
+          <button class="btn-master" onclick="markCurrentCard(true)">
+            ✓ Đã thuộc từ này
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 4: AI PRONUNCIATION PRACTICE -->
+    <div class="tab-pane" id="tab-pane-4">
+      <div class="practice-container">
+        <!-- Selector for words or full sentence -->
+        <div class="practice-selector" id="practice-selector">
+          <!-- Dynamically generated pills: Word 1 to 5 + Sentence -->
+        </div>
+
+        <!-- Practice Card -->
+        <div class="practice-card">
+          <div class="practice-target-label">
+            <span>🎯 Mục tiêu luyện phát âm:</span>
+            <span id="practice-badge" class="pos-badge">Từ vựng #1</span>
+          </div>
+          
+          <div class="practice-target-word" id="practice-target-text">Happy</div>
+          <div class="practice-target-ipa" id="practice-target-ipa">/ˈhæp.i/</div>
+          <div class="practice-target-mean" id="practice-target-mean">Vui vẻ, hạnh phúc</div>
+
+          <button class="practice-listen-btn" onclick="listenPracticeSample()">
+            <span>🔊</span>
+            <span>Nghe người bản xứ đọc mẫu</span>
+          </button>
+
+          <!-- Big Record Button -->
+          <div class="record-btn-wrap">
+            <button class="btn-record-main" id="btn-record-main" onclick="toggleSpeechRecording()">
+              🎙️
+            </button>
+          </div>
+          <div class="record-status-text" id="record-status-text">Bấm nút micro để bắt đầu nói</div>
+
+          <!-- AI Scoring Result Box -->
+          <div class="ai-result-box" id="ai-result-box">
+            <div class="score-dial-wrap">
+              <div class="score-circle" id="score-circle">
+                <span class="score-number" id="score-val">--</span>
+                <span class="score-unit">Điểm</span>
+              </div>
+              <div class="score-rating-meta">
+                <div class="score-badge" id="score-badge-text">Đang phân tích...</div>
+                <div class="score-tip" id="score-tip-text">Nhận xét phát âm chi tiết</div>
+              </div>
+            </div>
+
+            <div class="spoken-transcription">
+              <div class="spoken-label">AI ghi nhận bạn vừa đọc:</div>
+              <div class="spoken-text" id="spoken-transcript">"..."</div>
+              <div class="word-feedback-list" id="word-feedback-list">
+                <!-- Breakdown tags -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>Hệ thống tự học tiếng Anh tương tác • Tích hợp AI Chấm Điểm Phát Âm & Giọng đọc Bản Xứ</p>
+      <p>Dữ liệu chuẩn từ file tài liệu <code>50_Tu_Vung_Tieng_Anh_Co_Ban.docx</code></p>
+    </footer>
+
+  </div>
+
+  <!-- MODAL POPUP FOR CLICKED HIGHLIGHT WORD -->
+  <div class="word-modal-backdrop" id="word-modal" onclick="closeWordModal()">
+    <div class="word-modal-card" onclick="event.stopPropagation()">
+      <button class="modal-close-btn" onclick="closeWordModal()">✕</button>
+      <div style="display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px;">
+        <h3 id="modal-word" style="font-size: 26px; font-weight: 800; color: var(--text-main);">Word</h3>
+        <span id="modal-pos" class="pos-badge">adj</span>
+      </div>
+      <div id="modal-ipa" style="font-size: 16px; color: var(--primary); font-weight: 600; margin-bottom: 12px;">/ipa/</div>
+      <div id="modal-mean" style="font-size: 18px; font-weight: 700; color: #065F46; margin-bottom: 14px;">Nghĩa tiếng Việt</div>
+      
+      <div class="word-example-box" style="margin-bottom: 16px;">
+        <div id="modal-ex" class="example-en">Example sentence</div>
+        <div id="modal-ex-vi" class="example-vi">Bản dịch câu ví dụ</div>
+      </div>
+
+      <div style="display: flex; gap: 10px;">
+        <button class="btn-secondary" style="flex: 1; justify-content: center;" onclick="speakModalWord()">
+          🔊 Nghe phát âm
+        </button>
+        <button class="btn-secondary" id="modal-master-btn" style="flex: 1; justify-content: center;" onclick="toggleModalMaster()">
+          ✓ Đã thuộc
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast-msg">Thông báo</div>
+
+  <script>
+    const DAYS_DATA = [{"day": 1, "topic": "Cảm xúc (Emotions & Feelings)", "topic_short": "Cảm xúc", "words": [{"id": 1, "word": "Happy", "pos": "adj", "ipa": "/ˈhæp.i/", "mean": "Vui vẻ, hạnh phúc", "ex": "I am very happy today.", "ex_vi": "Hôm nay tôi rất vui."}, {"id": 2, "word": "Sad", "pos": "adj", "ipa": "/sæd/", "mean": "Buồn bã", "ex": "She feels sad because it is raining.", "ex_vi": "Cô ấy thấy buồn vì trời đang mưa."}, {"id": 3, "word": "Angry", "pos": "adj", "ipa": "/ˈæŋ.ɡri/", "mean": "Tức giận", "ex": "He is angry with his brother.", "ex_vi": "Anh ấy đang giận em trai của mình."}, {"id": 4, "word": "Scared", "pos": "adj", "ipa": "/skeəd/", "mean": "Sợ hãi", "ex": "The little boy is scared of the dark.", "ex_vi": "Cậu bé sợ bóng tối."}, {"id": 5, "word": "Tired", "pos": "adj", "ipa": "/ˈtaɪ.əd/", "mean": "Mệt mỏi", "ex": "I am tired after a long day.", "ex_vi": "Tôi mệt sau một ngày dài."}], "story_en": "Yesterday, I had a very memorable day. In the morning, I was <span class=\"hl\" data-id=\"5\">tired</span> after working late. Suddenly, a huge clap of thunder rang out, and my puppy was <span class=\"hl\" data-id=\"4\">scared</span> and hid behind the couch. My younger brother accidentally spilled his hot soup, which made our mother <span class=\"hl\" data-id=\"3\">angry</span> for a few minutes. I felt <span class=\"hl\" data-id=\"2\">sad</span> seeing the family tense, but we quickly cleaned up together, shared some sweet cookies, and soon everyone was <span class=\"hl\" data-id=\"1\">happy</span> again.", "story_vi": "Hôm qua, tôi đã trải qua một ngày thật đáng nhớ. Buổi sáng, tôi cảm thấy mệt mỏi sau khi làm việc muộn. Đột nhiên, một tiếng sấm lớn vang lên làm chú cún con sợ hãi và chui ra sau ghế sô pha. Em trai tôi vô ý làm đổ bát súp nóng khiến mẹ tức giận trong vài phút. Tôi cảm thấy buồn bã khi thấy không khí gia đình căng thẳng, nhưng sau đó mọi người cùng nhau dọn dẹp, chia nhau những chiếc bánh quy ngọt ngào và ai nấy lại cảm thấy vui vẻ như xưa."}, {"day": 2, "topic": "Cảm xúc & Màu sắc", "topic_short": "Cảm xúc & Màu sắc", "words": [{"id": 6, "word": "Excited", "pos": "adj", "ipa": "/ɪkˈsaɪ.tɪd/", "mean": "Hào hứng, phấn khích", "ex": "We are excited about the trip.", "ex_vi": "Chúng tôi rất hào hứng về chuyến đi."}, {"id": 7, "word": "Surprised", "pos": "adj", "ipa": "/səˈpraɪzd/", "mean": "Ngạc nhiên, bất ngờ", "ex": "She was surprised by the gift.", "ex_vi": "Cô ấy bất ngờ trước món quà."}, {"id": 8, "word": "Worried", "pos": "adj", "ipa": "/ˈwʌr.id/", "mean": "Lo lắng", "ex": "My mom is worried about my test.", "ex_vi": "Mẹ tôi lo lắng về bài kiểm tra của tôi."}, {"id": 9, "word": "Bored", "pos": "adj", "ipa": "/bɔːd/", "mean": "Chán nản", "ex": "He feels bored at home.", "ex_vi": "Anh ấy cảm thấy chán khi ở nhà."}, {"id": 10, "word": "Red", "pos": "n / adj", "ipa": "/red/", "mean": "Màu đỏ", "ex": "She has a red dress.", "ex_vi": "Cô ấy có một chiếc váy màu đỏ."}], "story_en": "Tom sat by the window feeling utterly <span class=\"hl\" data-id=\"9\">bored</span> on a quiet Sunday. Out of nowhere, the doorbell rang and he was deeply <span class=\"hl\" data-id=\"7\">surprised</span> to see a courier standing outside. The courier handed him a giant mystery parcel wrapped in bright <span class=\"hl\" data-id=\"10\">red</span> paper with a shiny golden ribbon. Tom felt a little <span class=\"hl\" data-id=\"8\">worried</span> that the sender had delivered to the wrong house. But when he noticed the parcel was an anniversary present from his sister, he became extraordinarily <span class=\"hl\" data-id=\"6\">excited</span>.", "story_vi": "Tom ngồi cạnh cửa sổ cảm thấy vô cùng chán nản vào một chiều Chủ nhật ảm đạm. Thật bất ngờ, tiếng chuông cửa reo và anh vô cùng ngạc nhiên khi thấy một người giao hàng đứng bên ngoài. Người giao hàng trao cho anh một bưu kiện bí mật khổng lồ gói bằng giấy màu đỏ rực rỡ với chiếc nơ vàng lấp lánh. Ban đầu Tom có chút lo lắng rằng người gửi giao nhầm nhà. Nhưng khi nhìn thấy tấm thiệp đề quà kỷ niệm từ chị gái mình, anh đã vô cùng hào hứng."}, {"day": 3, "topic": "Màu sắc (Colors)", "topic_short": "Màu sắc", "words": [{"id": 11, "word": "Blue", "pos": "n / adj", "ipa": "/bluː/", "mean": "Màu xanh dương", "ex": "The sky is blue today.", "ex_vi": "Bầu trời hôm nay màu xanh dương."}, {"id": 12, "word": "Green", "pos": "n / adj", "ipa": "/ɡriːn/", "mean": "Màu xanh lá cây", "ex": "The leaves on the tree are green.", "ex_vi": "Lá trên cây có màu xanh lá."}, {"id": 13, "word": "Yellow", "pos": "n / adj", "ipa": "/ˈjel.əʊ/", "mean": "Màu vàng", "ex": "I like this yellow flower.", "ex_vi": "Tôi thích bông hoa màu vàng này."}, {"id": 14, "word": "Black", "pos": "n / adj", "ipa": "/blæk/", "mean": "Màu đen", "ex": "He wears black shoes to work.", "ex_vi": "Anh ấy đi giày màu đen đi làm."}, {"id": 15, "word": "White", "pos": "n / adj", "ipa": "/waɪt/", "mean": "Màu trắng", "ex": "There is a white cat on the sofa.", "ex_vi": "Có một con mèo trắng trên ghế sofa."}], "story_en": "Mai enjoys painting nature scenes in her cozy studio on sunny mornings. Above her landscape, she paints a vast, cloudless <span class=\"hl\" data-id=\"11\">blue</span> sky that feels infinite. Rolling across the canvas are gentle hills decorated with fresh <span class=\"hl\" data-id=\"12\">green</span> grass and vivid <span class=\"hl\" data-id=\"13\">yellow</span> sunflowers catching the light. In the foreground near a small fence, a sweet <span class=\"hl\" data-id=\"15\">white</span> bunny plays happily beside a glossy <span class=\"hl\" data-id=\"14\">black</span> kitten.", "story_vi": "Mai rất thích vẽ phong cảnh thiên nhiên trong xưởng vẽ ấm cúng của mình vào những sớm mai ngập nắng. Phía trên bức tranh, cô vẽ một bầu trời màu xanh dương bao la không một gợn mây tạo cảm giác vô tận. Trải dài trên nền vải là những ngọn đồi thoai thoải điểm xuyết cỏ màu xanh lá cây tươi non cùng những bông hoa hướng dương màu vàng rực rỡ đón nắng. Ở khoảng sân phía trước gần hàng rào, một chú thỏ màu trắng đáng yêu đang nô đùa cạnh chú mèo màu đen bóng bẩy."}, {"day": 4, "topic": "Màu sắc & Giao thông", "topic_short": "Màu sắc & Xe cộ", "words": [{"id": 16, "word": "Orange", "pos": "n / adj", "ipa": "/ˈɒr.ɪndʒ/", "mean": "Màu cam", "ex": "My favorite color is orange.", "ex_vi": "Màu yêu thích của tôi là màu cam."}, {"id": 17, "word": "Pink", "pos": "n / adj", "ipa": "/pɪŋk/", "mean": "Màu hồng", "ex": "The girl has a pink bag.", "ex_vi": "Cô gái có một chiếc túi màu hồng."}, {"id": 18, "word": "Car", "pos": "n", "ipa": "/kɑːr/", "mean": "Xe ô tô", "ex": "My father drives a new car.", "ex_vi": "Bố tôi lái một chiếc ô tô mới."}, {"id": 19, "word": "Bus", "pos": "n", "ipa": "/bʌs/", "mean": "Xe buýt", "ex": "I go to school by bus.", "ex_vi": "Tôi đi học bằng xe buýt."}, {"id": 20, "word": "Bicycle", "pos": "n", "ipa": "/ˈbaɪ.sɪ.kəl/", "mean": "Xe đạp", "ex": "She rides her bicycle in the park.", "ex_vi": "Cô ấy đạp xe trong công viên."}], "story_en": "Every weekday morning, our neighborhood street wakes up with lively rhythm. Mr. Nam carefully reverses his sleek family <span class=\"hl\" data-id=\"18\">car</span> from the garage to head downtown. His cheerful daughter wears an <span class=\"hl\" data-id=\"16\">orange</span> jacket while proudly riding her cute <span class=\"hl\" data-id=\"17\">pink</span> <span class=\"hl\" data-id=\"20\">bicycle</span> along the park trail. Meanwhile, students gather at the corner waiting for the large electric <span class=\"hl\" data-id=\"19\">bus</span> to take them to campus safely.", "story_vi": "Mỗi sáng ngày trong tuần, con phố khu tôi lại thức giấc với nhịp sống rộn ràng. Chú Nam cẩn thận lùi chiếc xe ô tô gia đình bóng loáng ra khỏi gara để lên phố trung tâm. Cô con gái vui vẻ của chú khoác chiếc áo khoác màu cam, hào hứng đạp chiếc xe đạp màu hồng xinh xắn dọc theo lối đi công viên. Trong khi đó, các bạn học sinh tụ họp ở góc phố đón chuyến xe buýt điện cỡ lớn để tới trường an toàn."}, {"day": 5, "topic": "Giao thông (Transportation)", "topic_short": "Giao thông", "words": [{"id": 21, "word": "Motorbike", "pos": "n", "ipa": "/ˈməʊ.tə.baɪk/", "mean": "Xe máy", "ex": "Many people in Vietnam ride a motorbike.", "ex_vi": "Nhiều người ở Việt Nam đi xe máy."}, {"id": 22, "word": "Train", "pos": "n", "ipa": "/treɪn/", "mean": "Tàu hỏa", "ex": "The train arrives at 8 a.m.", "ex_vi": "Tàu hỏa đến lúc 8 giờ sáng."}, {"id": 23, "word": "Plane", "pos": "n", "ipa": "/pleɪn/", "mean": "Máy bay", "ex": "We will travel to Hanoi by plane.", "ex_vi": "Chúng tôi sẽ đi Hà Nội bằng máy bay."}, {"id": 24, "word": "Taxi", "pos": "n", "ipa": "/ˈtæk.si/", "mean": "Xe taxi", "ex": "Let's take a taxi to the airport.", "ex_vi": "Hãy bắt taxi ra sân bay nhé."}, {"id": 25, "word": "Boat", "pos": "n", "ipa": "/bəʊt/", "mean": "Thuyền, tàu nhỏ", "ex": "They cross the river by boat.", "ex_vi": "Họ qua sông bằng thuyền."}], "story_en": "Traveling around Vietnam offers countless wonderful experiences. In crowded city centers, navigating with an agile <span class=\"hl\" data-id=\"21\">motorbike</span> is fastest and most flexible. On heavy rainy days or late evenings, hiring a convenient <span class=\"hl\" data-id=\"24\">taxi</span> ensures a comfortable commute. For scenic cross-country trips, relaxing on an overnight express <span class=\"hl\" data-id=\"22\">train</span> or boarding an ultra-fast commercial <span class=\"hl\" data-id=\"23\">plane</span> saves valuable time, while cruising by wooden <span class=\"hl\" data-id=\"25\">boat</span> along Mekong delta canals gives unforgettable memories.", "story_vi": "Đi lại và du lịch tại Việt Nam đem đến vô vàn trải nghiệm tuyệt vời. Tại trung tâm đô thị đông đúc, việc di chuyển bằng một chiếc xe máy linh hoạt là nhanh nhất và tiện lợi nhất. Vào những ngày mưa to hoặc tối muộn, gọi một chiếc xe taxi tiện nghi sẽ đảm bảo chuyến đi luôn khô ráo. Cho những hành trình xuyên Việt ngắm cảnh, thư giãn trên chuyến tàu hỏa xuyên đêm hoặc lên một chiếc máy bay thương mại siêu tốc sẽ giúp tiết kiệm thời gian, trong khi dạo chơi bằng thuyền gỗ xuôi theo kênh rạch miền Tây sẽ để lại kỷ niệm khó quên."}, {"day": 6, "topic": "Gia đình (Family)", "topic_short": "Gia đình", "words": [{"id": 26, "word": "Father", "pos": "n", "ipa": "/ˈfɑː.ðər/", "mean": "Bố, cha", "ex": "My father is a doctor.", "ex_vi": "Bố tôi là bác sĩ."}, {"id": 27, "word": "Mother", "pos": "n", "ipa": "/ˈmʌð.ər/", "mean": "Mẹ", "ex": "My mother cooks delicious food.", "ex_vi": "Mẹ tôi nấu ăn rất ngon."}, {"id": 28, "word": "Brother", "pos": "n", "ipa": "/ˈbrʌð.ər/", "mean": "Anh trai, em trai", "ex": "I have one younger brother.", "ex_vi": "Tôi có một em trai."}, {"id": 29, "word": "Sister", "pos": "n", "ipa": "/ˈsɪs.tər/", "mean": "Chị gái, em gái", "ex": "My sister loves reading books.", "ex_vi": "Chị/Em gái tôi thích đọc sách."}, {"id": 30, "word": "Parents", "pos": "n", "ipa": "/ˈpeə.rənts/", "mean": "Bố mẹ", "ex": "I live with my parents.", "ex_vi": "Tôi sống cùng bố mẹ."}], "story_en": "Family is the warmest sanctuary where love always blooms. My hardworking <span class=\"hl\" data-id=\"26\">father</span> inspires me with his dedication, honesty, and wisdom. Beside him, my sweet <span class=\"hl\" data-id=\"27\">mother</span> takes gentle care of our household and prepares heartfelt family dinners. My sporty older <span class=\"hl\" data-id=\"28\">brother</span> teaches me football skills, while my little <span class=\"hl\" data-id=\"29\">sister</span> fills our living space with cheerful songs. Every single day, I feel deeply thankful to my loving <span class=\"hl\" data-id=\"30\">parents</span> for their endless support.", "story_vi": "Gia đình là bến đỗ bình yên và ấm áp nhất nơi tình yêu thương luôn đong đầy. Bố tôi chăm chỉ luôn truyền cảm hứng cho tôi bằng sự tận tụy, chân thành và thông tuệ. Bên cạnh bố, mẹ tôi dịu dàng chăm sóc chu đáo cho tổ ấm và chuẩn bị những bữa cơm nhà đậm đà yêu thương. Anh trai mê thể thao thường chỉ cho tôi các kỹ thuật đá bóng, trong khi em gái nhỏ luôn khuấy động căn nhà bằng những khúc ca ríu rít. Mỗi ngày trôi qua, tôi đều cảm thấy vô cùng biết ơn bố mẹ vì đã luôn yêu thương và ủng hộ tôi vô điều kiện."}, {"day": 7, "topic": "Gia đình & Nhà cửa", "topic_short": "Gia đình & Nhà cửa", "words": [{"id": 31, "word": "Grandfather", "pos": "n", "ipa": "/ˈɡræn.fɑː.ðər/", "mean": "Ông (nội / ngoại)", "ex": "My grandfather tells great stories.", "ex_vi": "Ông tôi kể những câu chuyện rất hay."}, {"id": 32, "word": "Grandmother", "pos": "n", "ipa": "/ˈɡræn.mʌð.ər/", "mean": "Bà (nội / ngoại)", "ex": "My grandmother grows flowers in the garden.", "ex_vi": "Bà tôi trồng hoa trong vườn."}, {"id": 33, "word": "Baby", "pos": "n", "ipa": "/ˈbeɪ.bi/", "mean": "Em bé", "ex": "The baby is sleeping peacefully.", "ex_vi": "Em bé đang ngủ ngon lành."}, {"id": 34, "word": "House", "pos": "n", "ipa": "/haʊs/", "mean": "Ngôi nhà", "ex": "Their house has a big yard.", "ex_vi": "Ngôi nhà của họ có một cái sân lớn."}, {"id": 35, "word": "Room", "pos": "n", "ipa": "/ruːm/", "mean": "Căn phòng", "ex": "My room is clean and bright.", "ex_vi": "Phòng của tôi sạch sẽ và sáng sủa."}], "story_en": "During holidays, our whole family loves gathering at our ancestral country <span class=\"hl\" data-id=\"34\">house</span>. Under the shade of green fruit trees, my wise <span class=\"hl\" data-id=\"31\">grandfather</span> reads poetry and chats with neighbors. In the tidy garden, my loving <span class=\"hl\" data-id=\"32\">grandmother</span> tends to blooming orchids and brews fresh herbal tea. Inside the quiet guest <span class=\"hl\" data-id=\"35\">room</span>, a sweet little <span class=\"hl\" data-id=\"33\">baby</span> takes an afternoon nap wrapped in a fluffy blanket.", "story_vi": "Vào những dịp nghỉ lễ, cả gia đình tôi rất thích tụ họp về ngôi nhà cổ kính ở quê ngoại. Dưới bóng mát của những hàng cây ăn quả xanh tươi, ông tôi thông thái đọc thơ và trò chuyện rôm rả cùng bà con lối xóm. Ngoài khoảnh vườn ngăn nắp, bà tôi hiền hậu chăm sóc những giò phong lan đang khoe sắc và hãm ấm trà thảo mộc tươi thơm ngát. Phía trong căn phòng khách yên bình, một em bé nhỏ ngoan ngoãn đang say giấc trưa trong chiếc chăn bông mềm mại."}, {"day": 8, "topic": "Nhà cửa (House & Home)", "topic_short": "Nhà cửa", "words": [{"id": 36, "word": "Kitchen", "pos": "n", "ipa": "/ˈkɪtʃ.ən/", "mean": "Nhà bếp", "ex": "Mom is making dinner in the kitchen.", "ex_vi": "Mẹ đang nấu bữa tối trong bếp."}, {"id": 37, "word": "Bedroom", "pos": "n", "ipa": "/ˈbed.ruːm/", "mean": "Phòng ngủ", "ex": "There is a big bed in my bedroom.", "ex_vi": "Có một chiếc giường lớn trong phòng ngủ của tôi."}, {"id": 38, "word": "Bathroom", "pos": "n", "ipa": "/ˈbɑːθ.ruːm/", "mean": "Phòng tắm", "ex": "Please wash your hands in the bathroom.", "ex_vi": "Hãy rửa tay trong phòng tắm."}, {"id": 39, "word": "Living room", "pos": "n", "ipa": "/ˈlɪv.ɪŋ ruːm/", "mean": "Phòng khách", "ex": "We watch TV together in the living room.", "ex_vi": "Chúng tôi xem TV cùng nhau ở phòng khách."}, {"id": 40, "word": "Door", "pos": "n", "ipa": "/dɔːr/", "mean": "Cửa ra vào", "ex": "Please close the door when you leave.", "ex_vi": "Vui lòng đóng cửa khi bạn rời đi."}], "story_en": "Step through our polished wooden front <span class=\"hl\" data-id=\"40\">door</span> and feel the immediate warmth of our living space. The first highlight is an airy, sunlit <span class=\"hl\" data-id=\"39\">living room</span> adorned with green indoor plants and soft sofas. To the left lies an open, modern <span class=\"hl\" data-id=\"36\">kitchen</span> where appetizing aromas fill the air each evening. Down the quiet hallway are private sanctuaries: a restful master <span class=\"hl\" data-id=\"37\">bedroom</span> with cozy lighting and a sparkling clean <span class=\"hl\" data-id=\"38\">bathroom</span> next door.", "story_vi": "Hãy bước qua cánh cửa ra vào bằng gỗ bóng loáng và cảm nhận ngay sự ấm cúng trong không gian sống của chúng tôi. Điểm nhấn đầu tiên là một phòng khách thoáng mát, ngập tràn ánh nắng điểm xuyết những chậu cây xanh và ghế sofa êm ái. Phía bên trái là một nhà bếp hiện đại mở nơi hương thơm món ngon ngào ngạt lan tỏa mỗi buổi chiều. Đi dọc hành lang yên tĩnh là những không gian riêng tư: một phòng ngủ chính yên tĩnh với ánh sáng dịu mắt và một phòng tắm sạch bóng kế bên."}, {"day": 9, "topic": "Nhà cửa & Trường học", "topic_short": "Đồ đạc & Lớp học", "words": [{"id": 41, "word": "Window", "pos": "n", "ipa": "/ˈwɪn.dəʊ/", "mean": "Cửa sổ", "ex": "Open the window to get fresh air.", "ex_vi": "Mở cửa sổ để đón không khí trong lành."}, {"id": 42, "word": "Table", "pos": "n", "ipa": "/ˈteɪ.bəl/", "mean": "Cái bàn", "ex": "Put the books on the table.", "ex_vi": "Hãy đặt sách lên bàn."}, {"id": 43, "word": "School", "pos": "n", "ipa": "/skuːl/", "mean": "Trường học", "ex": "My school is near my house.", "ex_vi": "Trường học của tôi ở gần nhà."}, {"id": 44, "word": "Teacher", "pos": "n", "ipa": "/ˈtiː.tʃər/", "mean": "Giáo viên", "ex": "Our English teacher is very kind.", "ex_vi": "Giáo viên tiếng Anh của chúng tôi rất tốt bụng."}, {"id": 45, "word": "Student", "pos": "n", "ipa": "/ˈstjuː.dənt/", "mean": "Học sinh, sinh viên", "ex": "She is a good student in her class.", "ex_vi": "Cô ấy là một học sinh giỏi trong lớp."}], "story_en": "Minh eagerly arrives at his neighborhood primary <span class=\"hl\" data-id=\"43\">school</span> before the morning chime. First, he walks over to open the high classroom <span class=\"hl\" data-id=\"41\">window</span> to welcome a cool morning breeze. He carefully places his textbooks and pencil case on his clean study <span class=\"hl\" data-id=\"42\">table</span>. When the beloved English <span class=\"hl\" data-id=\"44\">teacher</span> walks into the room with warm encouragement, each energetic <span class=\"hl\" data-id=\"45\">student</span> stands up attentively to begin the exciting lesson.", "story_vi": "Minh hào hứng tới trường học tiểu học gần nhà trước khi tiếng chuông ban mai vang lên. Việc đầu tiên là cậu bước lại mở toang cánh cửa sổ lớp học trên cao để đón làn gió sớm trong lành. Cậu cẩn thận sắp xếp sách giáo khoa và hộp bút lên chiếc bàn học ngăn nắp. Khi cô giáo viên tiếng Anh kính mến bước vào phòng với nụ cười động viên ấm áp, từng bạn học sinh tràn đầy năng lượng đều chú ý đứng dậy sẵn sàng bắt đầu tiết học thú vị."}, {"day": 10, "topic": "Trường học (School)", "topic_short": "Dụng cụ học tập", "words": [{"id": 46, "word": "Classroom", "pos": "n", "ipa": "/ˈklɑːs.ruːm/", "mean": "Phòng học, lớp học", "ex": "There are twenty desks in the classroom.", "ex_vi": "Có hai mươi cái bàn trong lớp học."}, {"id": 47, "word": "Book", "pos": "n", "ipa": "/bʊk/", "mean": "Quyển sách", "ex": "Open your book to page ten.", "ex_vi": "Hãy mở sách của bạn ra trang mười."}, {"id": 48, "word": "Pen", "pos": "n", "ipa": "/pen/", "mean": "Cây bút", "ex": "May I borrow your blue pen?", "ex_vi": "Tôi có thể mượn cây bút xanh của bạn không?"}, {"id": 49, "word": "Notebook", "pos": "n", "ipa": "/ˈnəʊt.bʊk/", "mean": "Quyển vở", "ex": "Write the new words in your notebook.", "ex_vi": "Hãy viết các từ mới vào vở của bạn."}, {"id": 50, "word": "Homework", "pos": "n", "ipa": "/ˈhəʊm.wɜːk/", "mean": "Bài tập về nhà", "ex": "I finish my homework before dinner.", "ex_vi": "Tôi làm xong bài tập về nhà trước bữa tối."}], "story_en": "Silence falls gracefully as the bell starts our final class session inside the bright <span class=\"hl\" data-id=\"46\">classroom</span>. Lan opens her colorful English grammar <span class=\"hl\" data-id=\"47\">book</span> to review key phrases. She picks up her smooth blue ink <span class=\"hl\" data-id=\"48\">pen</span> and summarizes every concept clearly into her spiral <span class=\"hl\" data-id=\"49\">notebook</span>. At the end of the lesson, the instructor reminds the whole class to complete their reading <span class=\"hl\" data-id=\"50\">homework</span> thoroughly before tomorrow morning.", "story_vi": "Sự tĩnh lặng trang nghiêm bao trùm khi tiếng chuông báo hiệu giờ học cuối ngày bắt đầu trong phòng học sáng sủa. Lan mở cuốn sách ngữ pháp tiếng Anh đầy màu sắc để ôn lại các mẫu câu quan trọng. Bạn cầm cây bút mực xanh trơn tru và tóm tắt rõ ràng từng khái niệm vào cuốn vở lò xo của mình. Đến cuối tiết học, thầy giáo căn dặn cả lớp nhớ hoàn thành chu đáo bài tập về nhà phần luyện đọc trước sáng ngày mai."}];
+
+    // STATE
+    let currentDayIndex = 0; // 0 to 9
+    let currentTab = 1;
+    let speechRate = 1.0;
+    let currentCardIndex = 0;
+    let cardOrder = [0, 1, 2, 3, 4];
+    let isFlipped = false;
+    let activeModalWordId = null;
+
+    // TAB 4 PRACTICE STATE
+    let practiceTargetType = 'word'; // 'word' or 'sentence'
+    let practiceWordIndex = 0; // 0 to 4
+    let isRecording = false;
+    let speechRecognizer = null;
+
+    // STORAGE KEYS
+    const STORAGE_KEY = 'antigravity_vocab_50_mastered';
+    const VOICE_STORAGE_KEY = 'antigravity_selected_us_female_voice';
+    const PRACTICE_SCORE_KEY = 'antigravity_practice_scores';
+
+    // HIGH QUALITY US FEMALE VOICES PRIORITY
+    const PREFERRED_VOICES_PATTERNS = [
+      { id: 'jenny', label: '🌟 Microsoft Jenny (Nữ Mỹ - Ngữ điệu Tự nhiên Bản xứ)', match: ['jenny', 'natural'] },
+      { id: 'aria', label: '🌟 Microsoft Aria (Nữ Mỹ - Trong trẻo & Tự nhiên)', match: ['aria', 'natural'] },
+      { id: 'michelle', label: 'Microsoft Michelle (Nữ Mỹ - Tự nhiên)', match: ['michelle', 'natural'] },
+      { id: 'ava', label: 'Microsoft Ava (Nữ Mỹ - Trầm ấm)', match: ['ava', 'natural'] },
+      { id: 'emma', label: 'Microsoft Emma (Nữ Mỹ - Tự nhiên)', match: ['emma', 'natural'] },
+      { id: 'google_us', label: '🌟 Google US English (Nữ Mỹ - Chuẩn Chrome)', match: ['google us english'] },
+      { id: 'samantha', label: 'Apple Samantha (Nữ Mỹ - Chuẩn Safari/iOS)', match: ['samantha'] },
+      { id: 'victoria', label: 'Apple Victoria (Nữ Mỹ)', match: ['victoria'] },
+      { id: 'zira', label: 'Microsoft Zira (Nữ Mỹ - Tiêu chuẩn)', match: ['zira'] }
+    ];
+
+    let availableVoices = [];
+    let selectedVoice = null;
+    window._activeUtterance = null;
+
+    function initVoices() {
+      if (!('speechSynthesis' in window)) {
+        document.getElementById('voice-badge').textContent = 'Trình duyệt không hỗ trợ';
+        return;
+      }
+
+      function populateVoices() {
+        availableVoices = window.speechSynthesis.getVoices();
+        if (!availableVoices || availableVoices.length === 0) return;
+
+        // Filter English voices
+        const enVoices = availableVoices.filter(v => v.lang.startsWith('en') || v.lang.includes('US') || v.lang.includes('GB'));
+
+        // Try to load saved voice
+        const savedVoiceName = localStorage.getItem(VOICE_STORAGE_KEY);
+        if (savedVoiceName) {
+          selectedVoice = availableVoices.find(v => v.name === savedVoiceName);
+        }
+
+        // If not selected, find best US female voice
+        if (!selectedVoice) {
+          for (const pattern of PREFERRED_VOICES_PATTERNS) {
+            const found = enVoices.find(v => {
+              const vName = v.name.toLowerCase();
+              return pattern.match.every(m => vName.includes(m));
+            });
+            if (found) {
+              selectedVoice = found;
+              break;
+            }
+          }
+        }
+
+        // Secondary fallback: any en-US female voice or en-US voice
+        if (!selectedVoice) {
+          selectedVoice = enVoices.find(v => v.lang === 'en-US' && (v.name.toLowerCase().includes('female') || v.name.toLowerCase().includes('natural') || v.name.toLowerCase().includes('zira')));
+        }
+        if (!selectedVoice) {
+          selectedVoice = enVoices.find(v => v.lang === 'en-US') || enVoices[0] || availableVoices[0];
+        }
+
+        renderVoiceDropdown(enVoices);
+        updateVoiceBadge();
+      }
+
+      populateVoices();
+      if (window.speechSynthesis.onvoiceschanged !== undefined) {
+        window.speechSynthesis.onvoiceschanged = populateVoices;
+      }
+      setTimeout(populateVoices, 300);
+      setTimeout(populateVoices, 1000);
+    }
+
+    function renderVoiceDropdown(enVoices) {
+      const select = document.getElementById('voice-select');
+      if (!select) return;
+      select.innerHTML = '';
+
+      enVoices.forEach(v => {
+        const opt = document.createElement('option');
+        opt.value = v.name;
+        
+        let friendlyName = v.name;
+        for (const p of PREFERRED_VOICES_PATTERNS) {
+          if (p.match.every(m => v.name.toLowerCase().includes(m))) {
+            friendlyName = p.label;
+            break;
+          }
+        }
+        if (v.name.toLowerCase().includes('natural') && !friendlyName.includes('🌟')) {
+          friendlyName = '🌟 ' + friendlyName + ' (Tự nhiên)';
+        }
+
+        opt.textContent = `${friendlyName} [${v.lang}]`;
+        if (selectedVoice && selectedVoice.name === v.name) {
+          opt.selected = true;
+        }
+        select.appendChild(opt);
+      });
+    }
+
+    function changeVoice(voiceName) {
+      selectedVoice = availableVoices.find(v => v.name === voiceName);
+      if (selectedVoice) {
+        localStorage.setItem(VOICE_STORAGE_KEY, selectedVoice.name);
+        updateVoiceBadge();
+        showToast(`Đã chuyển giọng đọc: ${selectedVoice.name}`);
+        testCurrentVoice();
+      }
+    }
+
+    function updateVoiceBadge() {
+      const badge = document.getElementById('voice-badge');
+      if (!badge) return;
+      if (selectedVoice) {
+        let isNatural = selectedVoice.name.toLowerCase().includes('natural') || selectedVoice.name.toLowerCase().includes('google');
+        let shortName = selectedVoice.name.split(' - ')[0].replace('Microsoft ', '').replace('Online', '').trim();
+        badge.textContent = `Nữ Mỹ: ${shortName} ${isNatural ? '✨ Tự nhiên' : ''}`;
+      } else {
+        badge.textContent = 'Giọng đọc mặc định';
+      }
+    }
+
+    function testCurrentVoice() {
+      const testPhrases = [
+        "Hello Trang! I am your American English voice assistant. Nice to practice with you!",
+        "Learning five English words every day is a wonderful habit. Keep up the great work!",
+        "I hope you enjoy this natural American accent. Let's make learning fun and easy!"
+      ];
+      const randomPhrase = testPhrases[Math.floor(Math.random() * testPhrases.length)];
+      speakText(randomPhrase, speechRate);
+    }
+
+    function getMasteredSet() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return new Set(JSON.parse(raw));
+      } catch (e) {
+        console.error(e);
+      }
+      return new Set();
+    }
+
+    function saveMasteredSet(setObj) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(setObj)));
+      } catch (e) {
+        console.error(e);
+      }
+      updateOverallProgress();
+      renderDaysNav();
+    }
+
+    // HIGH QUALITY NATURAL SPEECH SYNTHESIS ENGINE
+    function speakText(text, rate = speechRate) {
+      if (!('speechSynthesis' in window)) {
+        showToast('Trình duyệt không hỗ trợ Web Speech API.');
+        return;
+      }
+      window.speechSynthesis.cancel();
+
+      const utterance = new SpeechSynthesisUtterance(text);
+      if (selectedVoice) {
+        utterance.voice = selectedVoice;
+        utterance.lang = selectedVoice.lang || 'en-US';
+      } else {
+        utterance.lang = 'en-US';
+      }
+
+      utterance.pitch = 1.0;
+      utterance.rate = rate;
+
+      window._activeUtterance = utterance;
+      utterance.onend = () => { window._activeUtterance = null; };
+      utterance.onerror = () => { window._activeUtterance = null; };
+
+      window.speechSynthesis.speak(utterance);
+    }
+
+    function setSpeed(rate) {
+      speechRate = rate;
+      document.getElementById('speed-normal').classList.toggle('active', rate === 1.0);
+      document.getElementById('speed-slow').classList.toggle('active', rate === 0.8);
+      showToast(`Đã chọn tốc độ đọc: ${rate}x`);
+    }
+
+    // TOAST
+    let toastTimeout = null;
+    function showToast(msg) {
+      const t = document.getElementById('toast-msg');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        t.classList.remove('show');
+      }, 2200);
+    }
+
+    // PROGRESS
+    function updateOverallProgress() {
+      const mastered = getMasteredSet();
+      const count = mastered.size;
+      const percent = Math.round((count / 50) * 100);
+      document.getElementById('progress-summary').textContent = `Đã thuộc ${count}/50 từ (${percent}%)`;
+      document.getElementById('progress-percent').textContent = `${percent}%`;
+      document.getElementById('progress-bar-fill').style.width = `${percent}%`;
+    }
+
+    function resetProgress() {
+      if (confirm('Chị có chắc chắn muốn đặt lại toàn bộ tiến độ đã học không?')) {
+        localStorage.removeItem(STORAGE_KEY);
+        localStorage.removeItem(PRACTICE_SCORE_KEY);
+        updateOverallProgress();
+        renderDaysNav();
+        renderWordsList();
+        updateFlashcardView();
+        renderPracticeSelector();
+        updatePracticeCard();
+        showToast('Đã đặt lại toàn bộ tiến độ!');
+      }
+    }
+
+    // RENDER DAYS NAV
+    function renderDaysNav() {
+      const container = document.getElementById('days-grid');
+      container.innerHTML = '';
+      const mastered = getMasteredSet();
+
+      DAYS_DATA.forEach((d, idx) => {
+        const btn = document.createElement('button');
+        btn.className = `day-btn ${idx === currentDayIndex ? 'active' : ''}`;
+        
+        const dayWordIds = d.words.map(w => w.id);
+        const allCompleted = dayWordIds.every(id => mastered.has(id));
+        if (allCompleted) btn.classList.add('completed');
+
+        btn.onclick = () => selectDay(idx);
+
+        btn.innerHTML = `
+          <span class="day-num">Ngày ${d.day}</span>
+          <span class="day-status">
+            ${d.topic_short}
+            <span class="day-check">✓</span>
+          </span>
+        `;
+        container.appendChild(btn);
+      });
+    }
+
+    function selectDay(dayIdx) {
+      currentDayIndex = dayIdx;
+      currentCardIndex = 0;
+      cardOrder = [0, 1, 2, 3, 4];
+      isFlipped = false;
+      practiceWordIndex = 0;
+      practiceTargetType = 'word';
+
+      renderDaysNav();
+      updateDayHero();
+      renderWordsList();
+      renderStory();
+      updateFlashcardView();
+      renderPracticeSelector();
+      updatePracticeCard();
+    }
+
+    function updateDayHero() {
+      const d = DAYS_DATA[currentDayIndex];
+      document.getElementById('current-day-heading').textContent = `Ngày ${d.day}: 5 Từ Mới`;
+      document.getElementById('topic-name').textContent = `Chủ đề: ${d.topic}`;
+    }
+
+    // TAB SWITCHING (4 TABS)
+    function switchTab(tabNum) {
+      currentTab = tabNum;
+      for (let i = 1; i <= 4; i++) {
+        document.getElementById(`tab-btn-${i}`).classList.toggle('active', i === tabNum);
+        document.getElementById(`tab-pane-${i}`).classList.toggle('active', i === tabNum);
+      }
+      if (tabNum === 3) {
+        updateFlashcardView();
+      } else if (tabNum === 4) {
+        updatePracticeCard();
+      }
+    }
+
+    // TAB 1: WORDS LIST
+    function renderWordsList() {
+      const listContainer = document.getElementById('words-list');
+      listContainer.innerHTML = '';
+      const d = DAYS_DATA[currentDayIndex];
+      const mastered = getMasteredSet();
+
+      d.words.forEach((w, wIdx) => {
+        const isMastered = mastered.has(w.id);
+        const card = document.createElement('div');
+        card.className = 'word-card';
+        card.innerHTML = `
+          <div class="word-header">
+            <div class="word-title-group">
+              <span class="word-main">${w.word}</span>
+              <span class="pos-badge">${w.pos}</span>
+              <span class="word-ipa">${w.ipa}</span>
+            </div>
+            <div class="word-actions">
+              <button class="btn-check-master ${isMastered ? 'mastered' : ''}" onclick="toggleWordMaster(${w.id})">
+                ${isMastered ? '✓ Đã thuộc' : '○ Chưa thuộc'}
+              </button>
+              <button class="btn-mic-quick" onclick="goToPracticeWord(${wIdx})">
+                🎙️ Luyện đọc
+              </button>
+              <button class="btn-audio" onclick="speakText('${w.word}')" title="Phát âm từ">🔊</button>
+            </div>
+          </div>
+          <div class="word-meaning">${w.mean}</div>
+          <div class="word-example-box">
+            <div class="example-en">
+              <span>${w.ex}</span>
+              <button style="background:none;border:none;cursor:pointer;font-size:16px;" onclick="speakText('${w.ex}')" title="Đọc câu">🔊</button>
+            </div>
+            <div class="example-vi">→ ${w.ex_vi}</div>
+          </div>
+        `;
+        listContainer.appendChild(card);
+      });
+    }
+
+    function goToPracticeWord(wIdx) {
+      practiceWordIndex = wIdx;
+      practiceTargetType = 'word';
+      renderPracticeSelector();
+      updatePracticeCard();
+      switchTab(4);
+    }
+
+    function toggleWordMaster(wordId) {
+      const mastered = getMasteredSet();
+      if (mastered.has(wordId)) {
+        mastered.delete(wordId);
+        showToast('Đã chuyển sang: Cần ôn lại');
+      } else {
+        mastered.add(wordId);
+        showToast('✓ Tuyệt vời! Đã ghi nhận thuộc từ');
+      }
+      saveMasteredSet(mastered);
+      renderWordsList();
+      updateFlashcardView();
+    }
+
+    // TAB 2: STORY
+    function renderStory() {
+      const d = DAYS_DATA[currentDayIndex];
+      const enBox = document.getElementById('story-en-box');
+      const viBox = document.getElementById('story-vi-box');
+
+      enBox.innerHTML = d.story_en;
+      viBox.innerHTML = d.story_vi;
+
+      enBox.querySelectorAll('.hl').forEach(span => {
+        span.onclick = () => {
+          const wId = parseInt(span.getAttribute('data-id'));
+          openWordModal(wId);
+        };
+      });
+    }
+
+    function speakStory() {
+      const d = DAYS_DATA[currentDayIndex];
+      const cleanText = d.story_en.replace(/<[^>]*>?/gm, '');
+      speakText(cleanText, speechRate);
+    }
+
+    let isTranslationVisible = true;
+    function toggleTranslation() {
+      isTranslationVisible = !isTranslationVisible;
+      const viBox = document.getElementById('story-vi-box');
+      const btnText = document.getElementById('trans-btn-text');
+      const btnIcon = document.getElementById('trans-btn-icon');
+
+      if (isTranslationVisible) {
+        viBox.classList.remove('hidden');
+        btnText.textContent = 'Ẩn dịch nghĩa';
+        btnIcon.textContent = '👁️';
+      } else {
+        viBox.classList.add('hidden');
+        btnText.textContent = 'Hiện dịch nghĩa';
+        btnIcon.textContent = '👁️‍🗨️';
+      }
+    }
+
+    // WORD MODAL (CLICKED FROM STORY)
+    function openWordModal(wordId) {
+      activeModalWordId = wordId;
+      const d = DAYS_DATA[currentDayIndex];
+      const w = d.words.find(item => item.id === wordId);
+      if (!w) return;
+
+      document.getElementById('modal-word').textContent = w.word;
+      document.getElementById('modal-pos').textContent = w.pos;
+      document.getElementById('modal-ipa').textContent = w.ipa;
+      document.getElementById('modal-mean').textContent = w.mean;
+      document.getElementById('modal-ex').textContent = w.ex;
+      document.getElementById('modal-ex-vi').textContent = '→ ' + w.ex_vi;
+
+      const mastered = getMasteredSet();
+      const isM = mastered.has(w.id);
+      const mBtn = document.getElementById('modal-master-btn');
+      mBtn.textContent = isM ? '✓ Đã thuộc' : '○ Đánh dấu đã thuộc';
+      mBtn.style.color = isM ? '#0D9488' : '#0F172A';
+
+      document.getElementById('word-modal').classList.add('open');
+      speakText(w.word);
+    }
+
+    function closeWordModal() {
+      document.getElementById('word-modal').classList.remove('open');
+    }
+
+    function speakModalWord() {
+      if (!activeModalWordId) return;
+      const d = DAYS_DATA[currentDayIndex];
+      const w = d.words.find(item => item.id === activeModalWordId);
+      if (w) speakText(w.word);
+    }
+
+    function toggleModalMaster() {
+      if (!activeModalWordId) return;
+      toggleWordMaster(activeModalWordId);
+      openWordModal(activeModalWordId);
+    }
+
+    // TAB 3: 3D FLASHCARD
+    function getCurrentFlashcardWord() {
+      const d = DAYS_DATA[currentDayIndex];
+      const realIndex = cardOrder[currentCardIndex];
+      return d.words[realIndex];
+    }
+
+    function updateFlashcardView() {
+      const w = getCurrentFlashcardWord();
+      if (!w) return;
+
+      isFlipped = false;
+      document.getElementById('flashcard-3d').classList.remove('flipped');
+
+      document.getElementById('fc-front-pos').textContent = w.pos;
+      document.getElementById('fc-front-word').textContent = w.word;
+      document.getElementById('fc-front-ipa').textContent = w.ipa;
+
+      document.getElementById('fc-back-mean').textContent = w.mean;
+      document.getElementById('fc-back-ex').textContent = w.ex;
+      document.getElementById('fc-back-ex-vi').textContent = '→ ' + w.ex_vi;
+
+      document.getElementById('fc-counter').textContent = `Thẻ ${currentCardIndex + 1} / 5`;
+
+      const mastered = getMasteredSet();
+      const isM = mastered.has(w.id);
+      const statusPill = document.getElementById('fc-status-pill');
+      if (isM) {
+        statusPill.textContent = '✓ Đã thuộc';
+        statusPill.className = 'flashcard-status-pill mastered';
+      } else {
+        statusPill.textContent = '↻ Cần ôn lại';
+        statusPill.className = 'flashcard-status-pill review';
+      }
+    }
+
+    function flipCard() {
+      isFlipped = !isFlipped;
+      document.getElementById('flashcard-3d').classList.toggle('flipped', isFlipped);
+    }
+
+    function prevCard() {
+      currentCardIndex = (currentCardIndex - 1 + 5) % 5;
+      updateFlashcardView();
+    }
+
+    function nextCard() {
+      currentCardIndex = (currentCardIndex + 1) % 5;
+      updateFlashcardView();
+    }
+
+    function speakCurrentWord() {
+      const w = getCurrentFlashcardWord();
+      if (w) speakText(w.word);
+    }
+
+    function speakCurrentWordExample() {
+      const w = getCurrentFlashcardWord();
+      if (w) speakText(w.ex);
+    }
+
+    function markCurrentCard(isMastered) {
+      const w = getCurrentFlashcardWord();
+      if (!w) return;
+
+      const mastered = getMasteredSet();
+      if (isMastered) {
+        mastered.add(w.id);
+        showToast(`✓ Đã lưu: "${w.word}" vào danh sách ĐÃ THUỘC`);
+      } else {
+        mastered.delete(w.id);
+        showToast(`↻ Đã lưu: "${w.word}" cần ôn lại`);
+      }
+      saveMasteredSet(mastered);
+      updateFlashcardView();
+      renderWordsList();
+
+      setTimeout(() => {
+        nextCard();
+      }, 400);
+    }
+
+    function shuffleCards() {
+      for (let i = cardOrder.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [cardOrder[i], cardOrder[j]] = [cardOrder[j], cardOrder[i]];
+      }
+      currentCardIndex = 0;
+      updateFlashcardView();
+      showToast('🔀 Đã xáo trộn thứ tự các thẻ!');
+    }
+
+    // TAB 4: AI PRONUNCIATION PRACTICE & SCORING
+    function renderPracticeSelector() {
+      const selBox = document.getElementById('practice-selector');
+      if (!selBox) return;
+      selBox.innerHTML = '';
+      const d = DAYS_DATA[currentDayIndex];
+
+      d.words.forEach((w, idx) => {
+        const pill = document.createElement('button');
+        const isActive = (practiceTargetType === 'word' && practiceWordIndex === idx);
+        pill.className = `practice-tab-pill ${isActive ? 'active' : ''}`;
+        pill.textContent = `${idx + 1}. ${w.word}`;
+        pill.onclick = () => {
+          practiceTargetType = 'word';
+          practiceWordIndex = idx;
+          renderPracticeSelector();
+          updatePracticeCard();
+        };
+        selBox.appendChild(pill);
+      });
+
+      // Sentence Mode
+      const sentPill = document.createElement('button');
+      const isSentActive = (practiceTargetType === 'sentence');
+      sentPill.className = `practice-tab-pill ${isSentActive ? 'active' : ''}`;
+      sentPill.textContent = `💬 Câu ví dụ mẫu`;
+      sentPill.onclick = () => {
+        practiceTargetType = 'sentence';
+        renderPracticeSelector();
+        updatePracticeCard();
+      };
+      selBox.appendChild(sentPill);
+    }
+
+    function getCurrentPracticeTarget() {
+      const d = DAYS_DATA[currentDayIndex];
+      const w = d.words[practiceWordIndex];
+      if (practiceTargetType === 'word') {
+        return {
+          text: w.word,
+          ipa: w.ipa,
+          mean: w.mean,
+          label: `Từ vựng #${practiceWordIndex + 1}`
+        };
+      } else {
+        return {
+          text: w.ex,
+          ipa: 'Sentence Practice',
+          mean: w.ex_vi,
+          label: `Câu ví dụ (#${practiceWordIndex + 1})`
+        };
+      }
+    }
+
+    function updatePracticeCard() {
+      const target = getCurrentPracticeTarget();
+      document.getElementById('practice-badge').textContent = target.label;
+      document.getElementById('practice-target-text').textContent = target.text;
+      document.getElementById('practice-target-ipa').textContent = target.ipa;
+      document.getElementById('practice-target-mean').textContent = target.mean;
+
+      // Hide previous result
+      document.getElementById('ai-result-box').classList.remove('show');
+      resetRecordBtn();
+    }
+
+    function listenPracticeSample() {
+      const target = getCurrentPracticeTarget();
+      speakText(target.text, speechRate);
+    }
+
+    function resetRecordBtn() {
+      isRecording = false;
+      const btn = document.getElementById('btn-record-main');
+      btn.classList.remove('recording');
+      btn.innerHTML = '🎙️';
+      document.getElementById('record-status-text').className = 'record-status-text';
+      document.getElementById('record-status-text').textContent = 'Bấm nút micro để bắt đầu nói';
+    }
+
+    function toggleSpeechRecording() {
+      if (isRecording) {
+        stopSpeechRecording();
+      } else {
+        startSpeechRecording();
+      }
+    }
+
+    function startSpeechRecording() {
+      const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SpeechRecognition) {
+        alert('Trình duyệt của bạn hiện chưa hỗ trợ Web Speech Recognition API. Vui lòng sử dụng Google Chrome hoặc Microsoft Edge để trải nghiệm tính năng luyện đọc và AI chấm điểm.');
+        return;
+      }
+
+      window.speechSynthesis.cancel();
+      try {
+        speechRecognizer = new SpeechRecognition();
+        speechRecognizer.lang = 'en-US';
+        speechRecognizer.interimResults = false;
+        speechRecognizer.maxAlternatives = 1;
+
+        speechRecognizer.onstart = () => {
+          isRecording = true;
+          const btn = document.getElementById('btn-record-main');
+          btn.classList.add('recording');
+          btn.innerHTML = '⏹️';
+          const stat = document.getElementById('record-status-text');
+          stat.className = 'record-status-text listening';
+          stat.textContent = '🔴 Đang lắng nghe... Chị hãy đọc to mục tiêu trên!';
+        };
+
+        speechRecognizer.onresult = (event) => {
+          const transcript = event.results[0][0].transcript;
+          evaluateSpeech(transcript);
+        };
+
+        speechRecognizer.onerror = (event) => {
+          console.error('Speech recognition error:', event.error);
+          resetRecordBtn();
+          if (event.error === 'not-allowed') {
+            showToast('⚠️ Vui lòng cấp quyền truy cập Micro cho trình duyệt.');
+          } else {
+            showToast(`⚠️ Không nhận diện được âm thanh (${event.error}). Chị vui lòng thử lại!`);
+          }
+        };
+
+        speechRecognizer.onend = () => {
+          resetRecordBtn();
+        };
+
+        speechRecognizer.start();
+      } catch (err) {
+        console.error(err);
+        resetRecordBtn();
+        showToast('Không thể kích hoạt micro. Vui lòng thử lại.');
+      }
+    }
+
+    function stopSpeechRecording() {
+      if (speechRecognizer) {
+        speechRecognizer.stop();
+      }
+      resetRecordBtn();
+    }
+
+    // AI SCORING ALGORITHM
+    function evaluateSpeech(spokenText) {
+      const target = getCurrentPracticeTarget();
+      const targetText = target.text;
+
+      const score = calculateSimilarityScore(targetText, spokenText);
+      displayAIScore(targetText, spokenText, score);
+    }
+
+    function calculateSimilarityScore(target, spoken) {
+      const cleanTarget = target.toLowerCase().replace(/[^a-z0-9\s]/g, '').trim();
+      const cleanSpoken = spoken.toLowerCase().replace(/[^a-z0-9\s]/g, '').trim();
+
+      if (cleanTarget === cleanSpoken) return 100;
+
+      const targetWords = cleanTarget.split(/\s+/).filter(Boolean);
+      const spokenWords = cleanSpoken.split(/\s+/).filter(Boolean);
+
+      if (targetWords.length === 1 && spokenWords.length === 1) {
+        const dist = levenshtein(targetWords[0], spokenWords[0]);
+        const maxLen = Math.max(targetWords[0].length, spokenWords[0].length);
+        let sim = Math.max(0, 1 - dist / maxLen);
+        if (targetWords[0][0] === spokenWords[0][0]) sim += 0.05;
+        return Math.min(100, Math.round(sim * 100));
+      }
+
+      let matchedCount = 0;
+      targetWords.forEach(tw => {
+        if (spokenWords.includes(tw)) {
+          matchedCount += 1.0;
+        } else {
+          const close = spokenWords.some(sw => levenshtein(tw, sw) <= 1 && Math.abs(tw.length - sw.length) <= 1);
+          if (close) matchedCount += 0.75;
+        }
+      });
+
+      const wordRatio = matchedCount / targetWords.length;
+      const overallDist = levenshtein(cleanTarget, cleanSpoken);
+      const maxLen = Math.max(cleanTarget.length, cleanSpoken.length);
+      const charRatio = Math.max(0, 1 - overallDist / maxLen);
+
+      const finalScore = Math.round((wordRatio * 0.7 + charRatio * 0.3) * 100);
+      return Math.min(100, Math.max(0, finalScore));
+    }
+
+    function levenshtein(s1, s2) {
+      const m = s1.length, n = s2.length;
+      const d = [];
+      for (let i = 0; i <= m; i++) d[i] = [i];
+      for (let j = 0; j <= n; j++) d[0][j] = j;
+
+      for (let i = 1; i <= m; i++) {
+        for (let j = 1; j <= n; j++) {
+          if (s1[i - 1] === s2[j - 1]) {
+            d[i][j] = d[i - 1][j - 1];
+          } else {
+            d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + 1);
+          }
+        }
+      }
+      return d[m][n];
+    }
+
+    function displayAIScore(targetText, spokenText, score) {
+      const resultBox = document.getElementById('ai-result-box');
+      const scoreCircle = document.getElementById('score-circle');
+      const scoreVal = document.getElementById('score-val');
+      const badgeText = document.getElementById('score-badge-text');
+      const tipText = document.getElementById('score-tip-text');
+      const transcriptEl = document.getElementById('spoken-transcript');
+      const feedbackList = document.getElementById('word-feedback-list');
+
+      scoreVal.textContent = score;
+      transcriptEl.textContent = `"${spokenText}"`;
+
+      // Rating tiers
+      scoreCircle.className = 'score-circle';
+      if (score >= 88) {
+        scoreCircle.classList.add('excellent');
+        badgeText.textContent = '🌟 Xuất sắc! Phát âm chuẩn như người bản xứ';
+        tipText.textContent = 'Âm điệu tự nhiên, tròn vành rõ chữ. Chị duy trì phong độ này nhé!';
+        playSuccessChime(score);
+      } else if (score >= 70) {
+        scoreCircle.classList.add('good');
+        badgeText.textContent = '👍 Rất tốt! Phát âm rõ ràng, dễ hiểu';
+        tipText.textContent = 'Từ được nhận diện chuẩn xác. Hãy nghe lại loa và nhại thêm âm đuôi để đạt điểm tuyệt đối!';
+        playSuccessChime(score);
+      } else if (score >= 50) {
+        scoreCircle.classList.add('fair');
+        badgeText.textContent = '👌 Khá tốt! Cần chú ý thêm trọng âm';
+        tipText.textContent = 'Chị hãy bấm nút "Nghe mẫu", chú ý các âm nối hoặc âm gió rồi thử đọc lại nhé.';
+      } else {
+        scoreCircle.classList.add('poor');
+        badgeText.textContent = '↻ Chưa khớp! Hãy thử lại';
+        tipText.textContent = 'Đừng nản lòng nhé! Chị bấm nghe giọng mẫu đọc 2 lần rồi bấm micro phát âm lại.';
+      }
+
+      // Word breakdown tags
+      feedbackList.innerHTML = '';
+      const cleanTargetWords = targetText.replace(/[^a-zA-Z\s]/g, '').split(/\s+/).filter(Boolean);
+      const cleanSpokenWords = spokenText.toLowerCase().replace(/[^a-zA-Z\s]/g, '').split(/\s+/).filter(Boolean);
+
+      cleanTargetWords.forEach(tw => {
+        const isMatch = cleanSpokenWords.includes(tw.toLowerCase());
+        const tag = document.createElement('span');
+        tag.className = `wf-word ${isMatch ? 'correct' : 'missed'}`;
+        tag.textContent = `${isMatch ? '✓' : '✗'} ${tw}`;
+        feedbackList.appendChild(tag);
+      });
+
+      resultBox.classList.add('show');
+      showToast(`AI chấm điểm hoàn tất: ${score} điểm!`);
+    }
+
+    // WEB AUDIO API SOUND EFFECT FOR SUCCESS
+    function playSuccessChime(score) {
+      try {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContext) return;
+        const ctx = new AudioContext();
+        const now = ctx.currentTime;
+        const freqs = score >= 88 ? [523.25, 659.25, 783.99, 1046.50] : [523.25, 659.25, 783.99];
+
+        freqs.forEach((freq, idx) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, now + idx * 0.1);
+          gain.gain.setValueAtTime(0.12, now + idx * 0.1);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.1 + 0.35);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now + idx * 0.1);
+          osc.stop(now + idx * 0.1 + 0.4);
+        });
+      } catch (e) {
+        console.log(e);
+      }
+    }
+
+    // KEYBOARD SHORTCUTS
+    window.addEventListener('keydown', (e) => {
+      if (document.getElementById('word-modal').classList.contains('open')) return;
+
+      if (currentTab === 3) {
+        if (e.code === 'Space') {
+          e.preventDefault();
+          flipCard();
+        } else if (e.code === 'ArrowLeft') {
+          e.preventDefault();
+          prevCard();
+        } else if (e.code === 'ArrowRight') {
+          e.preventDefault();
+          nextCard();
+        }
+      }
+    });
+
+    // INITIALIZATION
+    window.addEventListener('DOMContentLoaded', () => {
+      initVoices();
+      selectDay(0);
+      updateOverallProgress();
+    });
+  </script>
+</body>
+</html>

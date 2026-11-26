@@ -1,0 +1,10 @@
+# Temporary audio
+*.mp3
+
+# Personal course PDFs and sensitive accounting documents
+*.pdf
+TIENG_ANH_KE_TOAN/
+
+# System / IDE
+.DS_Store
+Thumbs.db

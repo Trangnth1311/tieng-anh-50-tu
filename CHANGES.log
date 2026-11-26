@@ -1,0 +1,10 @@
+# NHẬT KÝ THAY ĐỔI DỰ ÁN (CHANGES.LOG)
+# Dự án: Học Tiếng Anh Cơ Bản - Lộ trình 10 ngày
+# Người thực hiện: Antigravity Assistant (dành cho Ninh Thị Huyền Trang)
+
+[2026-11-27 05:48:18] - index.html: Tạo mới ứng dụng web học tiếng Anh tương tác offline hoàn chỉnh gồm 50 từ vựng chia làm 10 ngày (mỗi ngày 5 từ). Tích hợp 3 Tab cốt lõi: Tab 1 (5 từ + loa phát âm 1.0x/0.8x), Tab 2 (Câu tình huống A1 highlight 5 từ mới + popup nghĩa/phát âm + bật/tắt dịch tiếng Việt), Tab 3 (Flashcard 3D lật mượt bằng chuột/phím Space + phân loại Đã thuộc/Cần ôn lại + xáo trộn thẻ + lưu tiến độ tự động vào localStorage).
+[2026-11-27 05:48:30] - CHANGES.log: Khởi tạo file nhật ký theo dõi thay đổi tệp tin theo quy định hệ thống.
+[2026-11-27 05:59:30] - index.html: Nâng cấp bộ phát âm sang giọng đọc Nữ chuẩn Anh - Mỹ chất lượng cao (ưu tiên Microsoft Jenny Natural / Aria Natural / Google US English). Bổ sung thanh chọn giọng đọc trực quan kèm nút "Nghe thử giọng", tinh chỉnh cao độ (pitch 1.0) và ngắt nghỉ tự nhiên, lưu cấu hình giọng yêu thích vào localStorage.
+[2026-11-27 06:05:47] - index.html: Bổ sung tính năng Tab 4 - Luyện Đọc & AI Chấm Điểm Phát Âm (Web Speech Recognition). Cho phép ghi âm giọng nói qua micro, thuật toán AI so sánh và chấm điểm phát âm từ 0-100 kèm phản hồi chi tiết từng từ (đúng/sai), thang đánh giá 4 cấp độ, hiệu ứng âm thanh chúc mừng Web Audio API và nút shortcut luyện đọc nhanh từ Tab 1.
+[2026-11-27 06:11:15] - index.html: Bổ sung thẻ PWA Mobile Web App (apple-mobile-web-app-capable, mobile-web-app-capable, theme-color, icon) để khi thêm vào màn hình chính trên điện thoại (iPhone/Android) sẽ mở toàn màn hình độc lập như một ứng dụng di động thực thụ.
+[2026-11-27 06:40:35] - .nojekyll, .gitignore, README.md: Khởi tạo các file cấu hình và tài liệu hướng dẫn chuẩn bị xuất bản lên GitHub Pages cho repository tieng-anh-50-tu.
